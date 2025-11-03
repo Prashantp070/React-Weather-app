@@ -1,0 +1,137 @@
+# 🌦️ React Weather App
+
+A modern and responsive **Weather Application** built using **React.js** and **Material-UI (MUI)**.  
+It allows users to search for any city and view live weather information fetched from a weather API.  
+The design features smooth animations, a pastel gradient background, and an interactive UI for an elegant user experience.
+
+---
+
+## 🚀 Features
+
+- 🌤️ Real-time weather updates using public weather API  
+- 🌍 Search weather by city name  
+- 💡 Beautiful glassmorphism UI with soft gradient background  
+- 📱 Fully responsive for all devices  
+- 🎨 Built with Material UI components  
+- ⚡ Powered by React Hooks (`useState`, `useEffect`)  
+- 💫 Smooth transitions and hover animations
+
+---
+
+## 🧰 Tech Stack
+
+| Category | Technology |
+|-----------|-------------|
+| **Frontend** | React.js (Vite) |
+| **UI Library** | Material UI (MUI) |
+| **Styling** | CSS3 (custom + MUI) |
+| **Icons** | MUI Icons |
+| **API** | OpenWeatherMap API (or similar) |
+| **Build Tool** | Vite |
+
+---
+
+## 📂 Folder Structure
+
+```
+react-weather-app/
+├── public/
+├── src/
+│   ├── components/
+│   │   ├── SearchBox.jsx
+│   │   ├── InfoBox.jsx
+│   ├── App.jsx
+│   ├── main.jsx
+│   ├── index.css
+│   └── assets/
+├── package.json
+├── vite.config.js
+└── README.md
+```
+
+---
+
+## ⚙️ Setup Instructions
+
+### 1️⃣ Clone the repository
+```bash
+git clone https://github.com/Rajan048/react-weather-app.git
+cd react-weather-app
+```
+
+### 2️⃣ Install dependencies
+```bash
+npm install
+```
+
+### 3️⃣ Add your Weather API key
+Open your `SearchBox.jsx` (or `.env` file if configured) and add your API key:
+```javascript
+const API_KEY = "your_api_key_here";
+```
+
+You can get a free API key from [OpenWeatherMap](https://openweathermap.org/api).
+
+### 4️⃣ Run the project
+```bash
+npm run dev
+```
+
+Your app will start locally on [http://localhost:5173](http://localhost:5173)
+
+---
+
+## 🌈 UI Design
+
+- The background uses a **smooth animated gradient** of soft pastel colors:
+  - `#87CEEB` (Light Blue)  
+  - `#C7B8EA` (Muted Indigo)  
+  - `#C9E4CA` (Soft Green)  
+  - `#F7D2C4` (Peach)  
+  - `#FFC5C5` (Blush Red)
+
+- Glassmorphic weather cards with blur and light shadows for a modern 3D look.
+
+---
+
+## 🧩 Scripts
+
+| Command | Description |
+|----------|--------------|
+| `npm run dev` | Run the development server |
+| `npm run build` | Build the app for production |
+| `npm run preview` | Preview the production build locally |
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!  
+If you'd like to improve this project:
+1. Fork this repository  
+2. Create a new branch: `git checkout -b feature-name`  
+3. Commit your changes: `git commit -m "Add new feature"`  
+4. Push to the branch: `git push origin feature-name`  
+5. Submit a Pull Request
+
+---
+
+## 👨‍💻 Author
+
+**Rajan Saini**    
+💼 [LinkedIn Profile](https://www.linkedin.com/in/rajansaini01/)
+
+---
+
+## 🪄 License
+
+This project is licensed under the **MIT License** – feel free to use and modify it.
+
+---
+
+## 💬 Acknowledgements
+
+- [React.js](https://react.dev/)
+- [Material UI](https://mui.com/)
+- [OpenWeatherMap API](https://openweathermap.org/)
+- Inspiration from various weather UI concepts on Dribbble 🌤️
